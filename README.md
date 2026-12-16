@@ -276,7 +276,7 @@ Atur Environment Variables di Vercel: `RAG_API_BASE_URL` (URL HTTPS layanan Fast
 
 # Dokumen Pendukung & Laporan
 
-- [Laporan Proyek UAS (Lengkap untuk Dosen)](docs/LAPORAN_PROYEK_UAS.md)
+- [Laporan Proyek UAS](docs/LAPORAN_PROYEK_UAS.md)
 - [Laporan Evaluasi & Skor Live/Mock](docs/EVALUATION_REPORT.md)
 - [Audit Korpus & Persiapan Data](docs/CORPUS_AUDIT.md)
 - [Ringkasan CRISP-DM & Skrip Demo](docs/CRISP_DM_SUMMARY.md)
