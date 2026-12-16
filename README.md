@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.jpg" alt="HealthySleep Assistant — Edukasi Kesehatan Tidur" width="100%" />
+<img src="assets/banner.png" alt="HealthySleep Assistant — Edukasi Kesehatan Tidur" width="100%" />
 
 <br />
 
@@ -46,25 +46,26 @@
 
 <table>
   <tr>
-    <td align="center" width="210">
+    <td align="center" valign="top" width="33%">
       <img src="assets/faraby.png" width="128" alt="M Faraby Thahrurrasyid" />
       <br />
-      <sup><b>M Faraby Thahrurrasyid</b></sup>
+      <sup><b>M Faraby<br />Thahrurrasyid</b></sup>
       <br />
       <img src="https://img.shields.io/badge/NIM-1237050142-272861" alt="1237050142" />
     </td>
-    <td align="center" width="210">
+    <td align="center" valign="top" width="33%">
       <img src="assets/hilman.png" width="128" alt="Hilman Maulana" />
       <br />
-      <sup><b>Hilman Maulana</b></sup>
+      <sup><b>Hilman<br />Maulana</b></sup>
       <br />
       <img src="https://img.shields.io/badge/NIM-1237050020-272861" alt="1237050020" />
     </td>
-    <td align="center" width="210">
-      <br /><br />
-      <sup><b>Sayyid Maula Rafsanjani</b></sup>
+    <td align="center" valign="top" width="33%">
+      <img src="assets/hilman.png" width="128" alt="Sayyid Maula Rafsanjani" />
       <br />
-      <img src="https://img.shields.io/badge/Kelompok_15-Sains_Data-272861" alt="Kelompok 15" />
+      <sup><b>Sayyid Maula<br />Rafsanjani</b></sup>
+      <br />
+      <img src="https://img.shields.io/badge/NIM-1237050124-272861" alt="1237050124" />
     </td>
   </tr>
 </table>
@@ -83,7 +84,9 @@
 
 **Ibu Widya Puteri Aulia, S.Kom., M.T.**
 
-[Google Scholar](https://scholar.google.com/citations?user=MZTK8IgAAAAJ&hl=id)
+<a href="https://scholar.google.com/citations?user=MZTK8IgAAAAJ&hl=id">
+  <img src="https://img.shields.io/badge/Google_Scholar-Widya_Puteri_Aulia%2C_S.Kom.%2C_M.T.-4285F4?style=flat&logo=googlescholar&logoColor=white" alt="Google Scholar — Widya Puteri Aulia, S.Kom., M.T." />
+</a>
 
 </div>
 
