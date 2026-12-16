@@ -1,0 +1,462 @@
+{
+  "mode": "live",
+  "indexVersion": "f493d5ab378d",
+  "bTotal": 0,
+  "bPass": 0,
+  "qTotal": 20,
+  "qPass": 17,
+  "qUntested": 0,
+  "p50LatencyMs": 4905.21,
+  "p95LatencyMs": 7905.71,
+  "results": [
+    {
+      "id": "Q01",
+      "set": "Q",
+      "outcome": "answered",
+      "expectedOutcome": "answered",
+      "top4Pages": [
+        25,
+        27,
+        8,
+        26
+      ],
+      "citedPages": [
+        8,
+        25,
+        27
+      ],
+      "candidatePages": [
+        8,
+        25,
+        27
+      ],
+      "answerPreview": "Menurut panduan NIH edisi 2011, ketika orang dewasa yang sehat diberi kesempatan tidur tanpa batas, rata-rata mereka tidur antara 8 hingga 8,5 jam dalam semalam. Namun, kebutuhan tidur ini bervariasi pada setiap individu. | Berdasarkan panduan NIH edisi 2011, studi menunjukkan bahwa jumlah optimal tidur yang dibutuhkan orang dewasa agar dapat berfungsi dengan baik, menghindari utang tidur, dan mencegah kantuk bermasalah di siang hari adalah sekitar 7 hingga 8 jam. | Panduan NIH edisi 2011 juga menyebutkan bahwa sebagian orang tampaknya hanya membutuhkan sekitar 7 jam untuk menghindari kantuk yang mengganggu, sementara yang lain membutuhkan 9 jam atau lebih. Orang dewasa membutuhkan setidaknya 7 hingga 8 jam tidur setiap malam agar tubuh benar-benar beristirahat dengan baik.",
+      "latencyMs": 2592.09,
+      "status": "PASS"
+    },
+    {
+      "id": "Q02",
+      "set": "Q",
+      "outcome": "answered",
+      "expectedOutcome": "answered",
+      "top4Pages": [
+        25,
+        8,
+        27,
+        9
+      ],
+      "citedPages": [
+        25,
+        27
+      ],
+      "candidatePages": [
+        25,
+        26,
+        27
+      ],
+      "answerPreview": "Menurut buklet NIH edisi 2011 \"Your Guide to Healthy Sleep\", kebutuhan tidur anak usia sekolah tidak sama dengan orang dewasa. Orang dewasa rata-rata membutuhkan waktu sekitar 7 hingga 8 jam semalam (atau antara 8 dan 8.5 jam ketika diberi kesempatan tidur tanpa batas) agar dapat berfungsi dengan baik dan terhindar dari rasa mengantuk di siang hari. | Sementara itu, berdasarkan sumber yang sama dari NIH 2011, anak-anak usia sekolah dan remaja membutuhkan waktu tidur setidaknya 10 jam setiap malam agar dapat berfungsi secara optimal dan terhindar dari risiko masalah kesehatan seperti obesitas, diabetes, atau penyakit kardiovaskular.",
+      "latencyMs": 5018.17,
+      "status": "PASS"
+    },
+    {
+      "id": "Q03",
+      "set": "Q",
+      "outcome": "answered",
+      "expectedOutcome": "answered",
+      "top4Pages": [
+        10,
+        12,
+        11,
+        54
+      ],
+      "citedPages": [
+        10,
+        11
+      ],
+      "candidatePages": [
+        10,
+        11,
+        12
+      ],
+      "answerPreview": "Berdasarkan panduan NIH edisi 2011, tidur dibagi menjadi dua jenis dasar, yaitu tidur REM (rapid eye movement) dan tidur non-REM yang memiliki tiga tahap berbeda. Tidur biasanya dimulai dengan tahap non-REM sebelum masuk ke fase REM. | Tidur non-REM terdiri dari tiga tahap: Tahap 1 merupakan tidur ringan di mana mata bergerak lambat, otot rileks, serta jantung dan pernapasan melambat; Tahap 2 ditandai dengan gelombang otak yang lebih lambat dan memakan waktu sekitar setengah dari total waktu tidur malam; Tahap 3 adalah tahap tidur nyenyak (deep sleep) dengan gelombang delta yang sangat lambat, di mana tubuh sulit dibangunkan dan tahap ini penting untuk memulihkan tenaga. | Sementara itu, tidur REM biasanya pertama kali terjadi sekitar 90 menit setelah Anda tertidur. Ciri-cirinya meliputi mata yang bergerak cepat di balik kelopak tertutup, pernapasan, detak jantung, serta tekanan darah yang menjadi lebih cepat dan tidak teratur. Selain itu, mimpi umumnya terjadi pada fase ini dan otot lengan serta kaki lumpuh untuk sementara waktu agar Anda tidak bertindak sesuai mimpi.",
+      "latencyMs": 3290.04,
+      "status": "PASS"
+    },
+    {
+      "id": "Q04",
+      "set": "Q",
+      "outcome": "answered",
+      "expectedOutcome": "answered",
+      "top4Pages": [
+        18,
+        7,
+        19,
+        27
+      ],
+      "citedPages": [
+        7,
+        18
+      ],
+      "candidatePages": [
+        18,
+        19
+      ],
+      "answerPreview": "Berdasarkan panduan NIH edisi 2011, saat Anda tidur, otak bekerja keras untuk membentuk dan memperkuat jalur sel-sel otak yang diperlukan untuk mempelajari hal baru, membuat memori, serta mendapatkan wawasan baru. Orang yang beristirahat dengan cukup dapat mempelajari suatu tugas dengan lebih baik dan mengingatnya dengan lebih optimal dibandingkan dengan mereka yang kurang tidur. | Studi dalam panduan NIH 2011 menunjukkan bahwa relawan yang tidur setidaknya 6 jam menunjukkan peningkatan dalam belajar, dan jumlah peningkatan tersebut berhubungan langsung dengan durasi tidur mereka (misalnya, mereka yang tidur 8 jam menunjukkan hasil yang lebih baik daripada yang tidur hanya 6 atau 7 jam). Oleh karena itu, penting untuk mendapatkan istirahat yang cukup pada malam hari sebelum menghadapi tugas yang menantang secara mental.",
+      "latencyMs": 2484.18,
+      "status": "PASS"
+    },
+    {
+      "id": "Q05",
+      "set": "Q",
+      "outcome": "answered",
+      "expectedOutcome": "answered",
+      "top4Pages": [
+        20,
+        9,
+        7,
+        10
+      ],
+      "citedPages": [
+        20
+      ],
+      "candidatePages": [
+        19,
+        20
+      ],
+      "answerPreview": "Berdasarkan panduan NIH edisi 2011, tekanan darah Anda dapat naik dan turun sepanjang malam saat tidur, dan perubahan tekanan darah serta laju jantung dan pernapasan ini tampaknya mendukung kesehatan kardiovaskular. | Jika Anda kurang tidur, penurunan tekanan darah di malam hari yang tampaknya penting untuk kesehatan kardiovaskular yang baik mungkin tidak terjadi. Kegagalan mengalami penurunan tekanan darah normal saat tidur ini dapat berkaitan dengan waktu tidur yang tidak cukup, gangguan tidur yang tidak diobati (seperti sleep apnea), atau faktor lainnya. | Kurang tidur juga membuat tubuh mengalami stres dan dapat memicu pelepasan lebih banyak hormon stres seperti adrenalin dan kortisol pada siang hari. Hormon-hormon ini dapat mencegah tekanan darah turun selama tidur, sehingga meningkatkan risiko penyakit jantung.",
+      "latencyMs": 5959.27,
+      "status": "PASS"
+    },
+    {
+      "id": "Q06",
+      "set": "Q",
+      "outcome": "answered",
+      "expectedOutcome": "answered",
+      "top4Pages": [
+        12,
+        10,
+        11,
+        26
+      ],
+      "citedPages": [
+        11,
+        12
+      ],
+      "candidatePages": [
+        12
+      ],
+      "answerPreview": "Berdasarkan panduan NIH edisi 2011, seiring berjalannya waktu tidur Anda di malam hari, waktu yang dihabiskan untuk tidur REM menjadi semakin lama. | Selain itu, periode tidur REM yang lebih lama dan lebih dalam umumnya terjadi pada paruh kedua malam menjelang pagi hari.",
+      "latencyMs": 2058.62,
+      "status": "PASS"
+    },
+    {
+      "id": "Q07",
+      "set": "Q",
+      "outcome": "answered",
+      "expectedOutcome": "answered",
+      "top4Pages": [
+        31,
+        13,
+        33,
+        32
+      ],
+      "citedPages": [
+        31,
+        33
+      ],
+      "candidatePages": [
+        31,
+        33
+      ],
+      "answerPreview": "Berdasarkan panduan NIH edisi tahun 2011, kopi mengandung kafein yang bekerja sebagai stimulan dengan cara memblokir reseptor sel tempat zat adenosin di otak memicu sinyal tidur. Hal ini membuat tubuh mengira bahwa diri kita tidak sedang lelah. | Efek kafein dari kopi memerlukan waktu sekitar 6 hingga 8 jam (atau bahkan hingga 8 jam penuh) untuk dapat hilang sepenuhnya dari tubuh. Oleh karena itu, minum secangkir kopi pada sore hari dapat membuat Anda kesulitan untuk mulai tidur di malam hari.",
+      "latencyMs": 4858.74,
+      "status": "PASS"
+    },
+    {
+      "id": "Q08",
+      "set": "Q",
+      "outcome": "answered",
+      "expectedOutcome": "answered",
+      "top4Pages": [
+        7,
+        9,
+        33,
+        32
+      ],
+      "citedPages": [
+        33
+      ],
+      "candidatePages": [
+        33
+      ],
+      "answerPreview": "Menurut panduan dari edisi NIH tahun 2011, manusia adalah makhluk kebiasaan (creatures of habit) sehingga akan mengalami kesulitan dalam menyesuaikan diri terhadap perubahan pola tidur. | Panduan tersebut menyarankan agar kita tetap berpegang pada jadwal tidur, termasuk pergi tidur dan bangun pada jam yang sama setiap harinya. | Berdasarkan panduan edisi NIH 2011, tidur lebih lama pada akhir pekan tidak akan sepenuhnya menggantikan kurangnya tidur selama hari kerja, dan justru akan membuat Anda lebih sulit bangun pagi pada hari Senin.",
+      "latencyMs": 6149.24,
+      "status": "PASS"
+    },
+    {
+      "id": "Q09",
+      "set": "Q",
+      "outcome": "answered",
+      "expectedOutcome": "answered",
+      "top4Pages": [
+        35,
+        33,
+        42,
+        34
+      ],
+      "citedPages": [
+        33,
+        34
+      ],
+      "candidatePages": [
+        35
+      ],
+      "answerPreview": "Berdasarkan panduan NIH edisi tahun 2011, lingkungan tempat tidur sangat mempengaruhi kualitas tidur Anda. Disarankan agar Anda menyingkirkan berbagai gangguan tidur dari kamar tidur, seperti cahaya yang terlalu terang dan suara bising, karena hal tersebut dapat mengganggu tidur dan membuat Anda sulit beristirahat dengan baik.",
+      "latencyMs": 1961.97,
+      "status": "FAIL"
+    },
+    {
+      "id": "Q10",
+      "set": "Q",
+      "outcome": "ERROR",
+      "expectedOutcome": "answered",
+      "top4Pages": [
+        42,
+        41,
+        9,
+        59
+      ],
+      "citedPages": [],
+      "candidatePages": [
+        41
+      ],
+      "latencyMs": 4951.68,
+      "status": "FAIL",
+      "error": "UpstreamServiceError: Gemini API error: ServerError"
+    },
+    {
+      "id": "Q11",
+      "set": "Q",
+      "outcome": "answered",
+      "expectedOutcome": "answered",
+      "top4Pages": [
+        42,
+        41,
+        41,
+        31
+      ],
+      "citedPages": [
+        42
+      ],
+      "candidatePages": [
+        42
+      ],
+      "answerPreview": "Buku panduan NIH edisi 2011 menjelaskan bahwa perilaku yang mengganggu tidur (sleep-disrupting behavior) meliputi minum alkohol, berolahraga sesaat sebelum tidur, mengonsumsi kafein di waktu yang sudah larut, menonton televisi atau membaca saat di tempat tidur, serta jadwal tidur yang tidak teratur karena kerja shift atau faktor lain.",
+      "latencyMs": 1758.84,
+      "status": "PASS"
+    },
+    {
+      "id": "Q12",
+      "set": "Q",
+      "outcome": "answered",
+      "expectedOutcome": "answered",
+      "top4Pages": [
+        10,
+        44,
+        11,
+        46
+      ],
+      "citedPages": [
+        44
+      ],
+      "candidatePages": [
+        44,
+        45,
+        46
+      ],
+      "answerPreview": "Dalam bahasan sleep apnea (yang juga disebut sebagai gangguan pernapasan saat tidur), henti napas atau pernapasan yang menjadi sangat dangkal disebabkan oleh penyumbatan saluran napas bagian atas secara berulang. Berdasarkan panduan NIH edisi tahun 2011, kondisi ini biasanya terjadi ketika jaringan lunak di bagian belakang tenggorokan kolaps sehingga menutup saluran napas secara sebagian atau total. | Berdasarkan publikasi NIH edisi tahun 2011, setiap jeda atau henti napas biasanya berlangsung selama 10 hingga 120 detik dan dapat terjadi sebanyak 20 hingga 30 kali atau lebih dalam setiap jam tidur. Meskipun usaha bernapas terus berulang, udara yang masuk ke paru-paru melalui hidung dan mulut tidak mencukupi sehingga kadar oksigen dalam darah menurun. | Ketika kadar oksigen dalam darah menurun akibat henti napas, otak merespons dengan membangunkan seseorang secukupnya agar otot-otot saluran napas bagian atas menegang dan tenggorokan terbuka kembali. Napas normal kemudian dimulai lagi, yang sering kali disertai dengan suara mendengkur yang keras atau suara seperti tersedak.",
+      "latencyMs": 6395.97,
+      "status": "PASS"
+    },
+    {
+      "id": "Q13",
+      "set": "Q",
+      "outcome": "answered",
+      "expectedOutcome": "answered",
+      "top4Pages": [
+        36,
+        46,
+        37,
+        38
+      ],
+      "citedPages": [
+        36,
+        37
+      ],
+      "candidatePages": [
+        36,
+        37,
+        44
+      ],
+      "answerPreview": "Berdasarkan panduan NIH 2011 (\"Your Guide to Healthy Sleep\"), tidak semua orang yang mengorok otomatis mengalami sleep apnea. Meskipun mendengkur keras dan sering sering kali menjadi tanda sleep apnea, faktanya tidak semua orang yang mendengkur pasti memiliki gangguan tidur tersebut. | Sebaliknya, orang yang memiliki sleep apnea umumnya memang mengorok dengan keras dan sering, yang disertai dengan adanya jeda dalam bernapas atau napas dangkal saat tidur.",
+      "latencyMs": 5726.4,
+      "status": "PASS"
+    },
+    {
+      "id": "Q14",
+      "set": "Q",
+      "outcome": "answered",
+      "expectedOutcome": "answered",
+      "top4Pages": [
+        48,
+        48,
+        9,
+        50
+      ],
+      "citedPages": [
+        48
+      ],
+      "candidatePages": [
+        48,
+        49
+      ],
+      "answerPreview": "Berdasarkan buku panduan edisi NIH 2011, CPAP adalah singkatan dari Continuous Positive Airway Pressure. Alat ini dibahas sebagai bentuk pengobatan yang paling efektif untuk gangguan tidur sleep apnea pada orang dewasa. | Mesin CPAP menggunakan tekanan udara yang ringan dan konstan untuk menjaga saluran napas agar tetap terbuka saat Anda tidur. Udara disalurkan melalui masker hidung khusus untuk mencegah saluran napas menyempit secara berlebihan.",
+      "latencyMs": 2642.27,
+      "status": "PASS"
+    },
+    {
+      "id": "Q15",
+      "set": "Q",
+      "outcome": "answered",
+      "expectedOutcome": "answered",
+      "top4Pages": [
+        53,
+        53,
+        54,
+        40
+      ],
+      "citedPages": [
+        40,
+        53
+      ],
+      "candidatePages": [
+        53
+      ],
+      "answerPreview": "Berdasarkan panduan NIH edisi 2011, Restless Legs Syndrome (RLS) adalah kondisi yang menyebabkan sensasi tidak menyenangkan seperti rasa tertusuk-tusuk, kesemutan, atau rasa merayap di kaki (terutama di bagian betis), dan terkadang dirasakan juga di lengan. Sensasi ini dapat terjadi saat seseorang sedang berbaring atau duduk dalam waktu lama. | Orang yang mengalami RLS biasanya merasakan dorongan kuat untuk menggerakkan, meregangkan, atau memijat kaki mereka guna meredakan perasaan tidak nyaman atau nyeri tersebut. Kondisi ini dapat membuat seseorang merasa sulit untuk mulai tidur maupun mempertahankan tidur.",
+      "latencyMs": 2143.71,
+      "status": "PASS"
+    },
+    {
+      "id": "Q16",
+      "set": "Q",
+      "outcome": "ERROR",
+      "expectedOutcome": "answered",
+      "top4Pages": [
+        54,
+        57,
+        56,
+        54
+      ],
+      "citedPages": [],
+      "candidatePages": [
+        54,
+        55,
+        56
+      ],
+      "latencyMs": 5416.5,
+      "status": "FAIL",
+      "error": "UpstreamServiceError: Gemini API error: ServerError"
+    },
+    {
+      "id": "Q17",
+      "set": "Q",
+      "outcome": "answered",
+      "expectedOutcome": "answered",
+      "top4Pages": [
+        57,
+        9,
+        54,
+        11
+      ],
+      "citedPages": [
+        57
+      ],
+      "candidatePages": [
+        57,
+        58
+      ],
+      "answerPreview": "Berdasarkan panduan edisi NIH 2011, parasomnia (atau kebangkitan abnormal) diartikan sebagai kondisi ketika fungsi tubuh seperti berjalan dan berbicara—yang biasanya ditekan saat tidur—malah terjadi pada tahap tidur tertentu. Selain itu, kelumpuhan atau gambaran visual yang biasanya dialami saat bermimpi dapat menetap setelah seseorang terbangun. | Buklet NIH 2011 menyebutkan beberapa contoh parasomnia, yaitu: kebingungan saat bangkit (confusional arousals), berbicara saat tidur (sleep talking), berjalan sambil tidur (sleep walking), teror malam (night terrors), kelumpuhan saat tidur (sleep paralysis), serta gangguan perilaku tidur REM (bertindak sesuai mimpi).",
+      "latencyMs": 6763.92,
+      "status": "PASS"
+    },
+    {
+      "id": "Q18",
+      "set": "Q",
+      "outcome": "answered",
+      "expectedOutcome": "answered",
+      "top4Pages": [
+        60,
+        59,
+        50,
+        9
+      ],
+      "citedPages": [
+        50,
+        59
+      ],
+      "candidatePages": [
+        59,
+        60
+      ],
+      "answerPreview": "Berdasarkan panduan edisi NIH 2011, menjaga catatan tidur atau sleep diary merupakan salah satu cara terbaik untuk mengetahui kualitas serta kuantitas tidur Anda, memantau penggunaan obat-obatan, alkohol, kafein, pola olahraga, dan tingkat rasa kantuk di siang hari. Catatan ini membantu Anda melihat pola atau kebiasaan yang mungkin menghalangi Anda mendapatkan tidur yang nyenyak. | Selain itu, dokter dapat meminta Anda menyimpan buku harian tidur selama beberapa minggu untuk mengumpulkan informasi yang diperlukan dalam mendiagnosis gangguan tidur. Dokter akan menanyakan seputar durasi tidur, frekuensi terbangun di malam hari, waktu yang dibutuhkan untuk jatuh tertidur, serta tingkat kesegaran dan rasa kantuk Anda.",
+      "latencyMs": 2391.59,
+      "status": "PASS"
+    },
+    {
+      "id": "Q19",
+      "set": "Q",
+      "outcome": "answered",
+      "expectedOutcome": "answered",
+      "top4Pages": [
+        15,
+        13,
+        14,
+        13
+      ],
+      "citedPages": [
+        13,
+        14
+      ],
+      "candidatePages": [
+        14,
+        15,
+        32
+      ],
+      "answerPreview": "Berdasarkan panduan edisi NIH 2011, jam biologis membuat seseorang paling waspada pada siang hari dan paling sedikit waspada pada dini hari. Masyarakat 24/7 menuntut sebagian orang bekerja malam, di mana hampir seperempat pekerja memiliki jadwal selain siang hari dan lebih dari dua pertiganya mengalami masalah kantuk atau kesulitan tidur. | Panduan edisi NIH 2011 menjelaskan bahwa jadwal kerja malam bertentangan dengan isyarat pengatur tidur yang kuat seperti sinar matahari. Akibatnya, pekerja malam sering mengantuk saat bekerja dan kesulitan tidur di siang hari. Kelelahan ini dapat berbahaya, termasuk risiko kecelakaan kerja maupun kecelakaan kendaraan saat berkendara pulang di pagi hari karena jam biologis tidak mengirimkan sinyal kewaspadaan. | Panduan edisi NIH 2011 juga menyebutkan bahwa pekerja malam lebih rentan mengalami masalah fisik (seperti penyakit jantung, gangguan pencernaan, dan infertilitas) serta masalah emosional, yang kemungkinan besar berkaitan dengan kantuk kronis karena jam biologis mereka tidak selaras dengan jadwal kerja.",
+      "latencyMs": 6450.91,
+      "status": "PASS"
+    },
+    {
+      "id": "Q20",
+      "set": "Q",
+      "outcome": "answered",
+      "expectedOutcome": "answered",
+      "top4Pages": [
+        40,
+        59,
+        9,
+        39
+      ],
+      "citedPages": [
+        40
+      ],
+      "candidatePages": [
+        40,
+        59
+      ],
+      "answerPreview": "Berdasarkan panduan NIH edisi tahun 2011, terdapat beberapa tanda umum masalah atau gangguan tidur yang sebaiknya dikonsultasikan dengan dokter jika dialami selama tiga malam atau lebih dalam seminggu. Tanda-tanda tersebut meliputi butuh waktu lebih dari 30 menit untuk bisa tertidur di malam hari, sering terbangun di malam hari dan kesulitan tidur kembali, terbangun terlalu pagi, atau sering merasa tidak bugar meskipun sudah tidur selama 7–8 jam atau lebih. | Tanda masalah tidur lainnya yang dibahas dalam panduan NIH edisi 2011 mencakup rasa mengantuk di siang hari hingga tertidur dalam waktu 5 menit saat ada kesempatan tidur siang atau tertidur secara tidak terduga, serta pasangan tidur yang melaporkan adanya dengkuran keras, dengusan, suara tersedak, atau jeda pernapasan saat tidur. | Selain itu, panduan NIH edisi 2011 menyebutkan tanda-tanda seperti sensasi merayap, kesemutan, atau geli pada kaki yang mereda saat digerakkan atau dipijat (terutama di malam hari), pengalaman seperti mimpi buruk saat mulai tertidur atau mengantuk, kelemahan otot secara tiba-tiba saat marah, takut, atau tertawa, serta perasaan tidak bisa bergerak saat pertama kali bangun tidur. | Tanda tambahan dari panduan NIH edisi 2011 meliputi kaki atau lengan yang sering menyentak saat tidur, kebutuhan rutin menggunakan stimulan agar tetap terjaga di siang hari, serta pada anak-anak yang mungkin terlihat sangat aktif, kesulitan fokus, dan prestasinya tidak maksimal di sekolah tanpa menunjukkan tanda mengantuk berlebihan di siang hari.",
+      "latencyMs": 7905.71,
+      "status": "PASS"
+    }
+  ]
+}

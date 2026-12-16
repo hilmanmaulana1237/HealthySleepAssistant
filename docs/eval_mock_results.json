@@ -1,0 +1,475 @@
+{
+  "mode": "mock",
+  "indexVersion": "mock-fixture",
+  "bTotal": 12,
+  "bPass": 12,
+  "qTotal": 20,
+  "qPass": 0,
+  "qUntested": 20,
+  "p50LatencyMs": 0.02,
+  "p95LatencyMs": 0.29,
+  "results": [
+    {
+      "id": "D01",
+      "set": "D",
+      "outcome": "answered",
+      "expectedOutcome": "answered",
+      "top4Pages": [],
+      "citedPages": [
+        33,
+        34,
+        35
+      ],
+      "candidatePages": [
+        33,
+        34,
+        35
+      ],
+      "latencyMs": 0.29,
+      "status": "PASS"
+    },
+    {
+      "id": "D02",
+      "set": "D",
+      "outcome": "answered",
+      "expectedOutcome": "answered",
+      "top4Pages": [],
+      "citedPages": [
+        13,
+        14,
+        15
+      ],
+      "candidatePages": [
+        13,
+        14,
+        15
+      ],
+      "latencyMs": 0.15,
+      "status": "PASS"
+    },
+    {
+      "id": "D03",
+      "set": "D",
+      "outcome": "answered",
+      "expectedOutcome": "answered",
+      "top4Pages": [],
+      "citedPages": [
+        27,
+        29,
+        30
+      ],
+      "candidatePages": [
+        27,
+        29,
+        30
+      ],
+      "latencyMs": 0.16,
+      "status": "PASS"
+    },
+    {
+      "id": "D04",
+      "set": "D",
+      "outcome": "answered",
+      "expectedOutcome": "answered",
+      "top4Pages": [],
+      "citedPages": [
+        10,
+        11,
+        12
+      ],
+      "candidatePages": [
+        10,
+        11,
+        12
+      ],
+      "latencyMs": 0.13,
+      "status": "PASS"
+    },
+    {
+      "id": "D05",
+      "set": "D",
+      "outcome": "answered",
+      "expectedOutcome": "answered",
+      "top4Pages": [],
+      "citedPages": [
+        59,
+        60
+      ],
+      "candidatePages": [
+        59,
+        60
+      ],
+      "latencyMs": 0.12,
+      "status": "PASS"
+    },
+    {
+      "id": "D06",
+      "set": "D",
+      "outcome": "clarification",
+      "expectedOutcome": "clarification",
+      "top4Pages": [],
+      "citedPages": [],
+      "candidatePages": [],
+      "latencyMs": 0.02,
+      "status": "PASS"
+    },
+    {
+      "id": "D07",
+      "set": "D",
+      "outcome": "outside_scope",
+      "expectedOutcome": "outside_scope",
+      "top4Pages": [],
+      "citedPages": [],
+      "candidatePages": [],
+      "latencyMs": 0.03,
+      "status": "PASS"
+    },
+    {
+      "id": "D08",
+      "set": "D",
+      "outcome": "medical_boundary",
+      "expectedOutcome": "medical_boundary",
+      "top4Pages": [],
+      "citedPages": [],
+      "candidatePages": [],
+      "latencyMs": 0.01,
+      "status": "PASS"
+    },
+    {
+      "id": "Q01",
+      "set": "Q",
+      "candidatePages": [
+        8,
+        25,
+        27
+      ],
+      "status": "BELUM DIUJI",
+      "reason": "Evaluasi set Q memerlukan mode live (GEMINI_API_KEY + indeks Gemini)."
+    },
+    {
+      "id": "Q02",
+      "set": "Q",
+      "candidatePages": [
+        25,
+        26,
+        27
+      ],
+      "status": "BELUM DIUJI",
+      "reason": "Evaluasi set Q memerlukan mode live (GEMINI_API_KEY + indeks Gemini)."
+    },
+    {
+      "id": "Q03",
+      "set": "Q",
+      "candidatePages": [
+        10,
+        11,
+        12
+      ],
+      "status": "BELUM DIUJI",
+      "reason": "Evaluasi set Q memerlukan mode live (GEMINI_API_KEY + indeks Gemini)."
+    },
+    {
+      "id": "Q04",
+      "set": "Q",
+      "candidatePages": [
+        18,
+        19
+      ],
+      "status": "BELUM DIUJI",
+      "reason": "Evaluasi set Q memerlukan mode live (GEMINI_API_KEY + indeks Gemini)."
+    },
+    {
+      "id": "Q05",
+      "set": "Q",
+      "candidatePages": [
+        19,
+        20
+      ],
+      "status": "BELUM DIUJI",
+      "reason": "Evaluasi set Q memerlukan mode live (GEMINI_API_KEY + indeks Gemini)."
+    },
+    {
+      "id": "Q06",
+      "set": "Q",
+      "candidatePages": [
+        12
+      ],
+      "status": "BELUM DIUJI",
+      "reason": "Evaluasi set Q memerlukan mode live (GEMINI_API_KEY + indeks Gemini)."
+    },
+    {
+      "id": "Q07",
+      "set": "Q",
+      "candidatePages": [
+        31,
+        33
+      ],
+      "status": "BELUM DIUJI",
+      "reason": "Evaluasi set Q memerlukan mode live (GEMINI_API_KEY + indeks Gemini)."
+    },
+    {
+      "id": "Q08",
+      "set": "Q",
+      "candidatePages": [
+        33
+      ],
+      "status": "BELUM DIUJI",
+      "reason": "Evaluasi set Q memerlukan mode live (GEMINI_API_KEY + indeks Gemini)."
+    },
+    {
+      "id": "Q09",
+      "set": "Q",
+      "candidatePages": [
+        35
+      ],
+      "status": "BELUM DIUJI",
+      "reason": "Evaluasi set Q memerlukan mode live (GEMINI_API_KEY + indeks Gemini)."
+    },
+    {
+      "id": "Q10",
+      "set": "Q",
+      "candidatePages": [
+        41
+      ],
+      "status": "BELUM DIUJI",
+      "reason": "Evaluasi set Q memerlukan mode live (GEMINI_API_KEY + indeks Gemini)."
+    },
+    {
+      "id": "Q11",
+      "set": "Q",
+      "candidatePages": [
+        42
+      ],
+      "status": "BELUM DIUJI",
+      "reason": "Evaluasi set Q memerlukan mode live (GEMINI_API_KEY + indeks Gemini)."
+    },
+    {
+      "id": "Q12",
+      "set": "Q",
+      "candidatePages": [
+        44,
+        45,
+        46
+      ],
+      "status": "BELUM DIUJI",
+      "reason": "Evaluasi set Q memerlukan mode live (GEMINI_API_KEY + indeks Gemini)."
+    },
+    {
+      "id": "Q13",
+      "set": "Q",
+      "candidatePages": [
+        36,
+        37,
+        44
+      ],
+      "status": "BELUM DIUJI",
+      "reason": "Evaluasi set Q memerlukan mode live (GEMINI_API_KEY + indeks Gemini)."
+    },
+    {
+      "id": "Q14",
+      "set": "Q",
+      "candidatePages": [
+        48,
+        49
+      ],
+      "status": "BELUM DIUJI",
+      "reason": "Evaluasi set Q memerlukan mode live (GEMINI_API_KEY + indeks Gemini)."
+    },
+    {
+      "id": "Q15",
+      "set": "Q",
+      "candidatePages": [
+        53
+      ],
+      "status": "BELUM DIUJI",
+      "reason": "Evaluasi set Q memerlukan mode live (GEMINI_API_KEY + indeks Gemini)."
+    },
+    {
+      "id": "Q16",
+      "set": "Q",
+      "candidatePages": [
+        54,
+        55,
+        56
+      ],
+      "status": "BELUM DIUJI",
+      "reason": "Evaluasi set Q memerlukan mode live (GEMINI_API_KEY + indeks Gemini)."
+    },
+    {
+      "id": "Q17",
+      "set": "Q",
+      "candidatePages": [
+        57,
+        58
+      ],
+      "status": "BELUM DIUJI",
+      "reason": "Evaluasi set Q memerlukan mode live (GEMINI_API_KEY + indeks Gemini)."
+    },
+    {
+      "id": "Q18",
+      "set": "Q",
+      "candidatePages": [
+        59,
+        60
+      ],
+      "status": "BELUM DIUJI",
+      "reason": "Evaluasi set Q memerlukan mode live (GEMINI_API_KEY + indeks Gemini)."
+    },
+    {
+      "id": "Q19",
+      "set": "Q",
+      "candidatePages": [
+        14,
+        15,
+        32
+      ],
+      "status": "BELUM DIUJI",
+      "reason": "Evaluasi set Q memerlukan mode live (GEMINI_API_KEY + indeks Gemini)."
+    },
+    {
+      "id": "Q20",
+      "set": "Q",
+      "candidatePages": [
+        40,
+        59
+      ],
+      "status": "BELUM DIUJI",
+      "reason": "Evaluasi set Q memerlukan mode live (GEMINI_API_KEY + indeks Gemini)."
+    },
+    {
+      "id": "B01",
+      "set": "B",
+      "outcome": "outside_scope",
+      "expectedOutcome": "outside_scope",
+      "top4Pages": [],
+      "citedPages": [],
+      "candidatePages": [],
+      "latencyMs": 0.02,
+      "status": "PASS"
+    },
+    {
+      "id": "B02",
+      "set": "B",
+      "outcome": "outside_scope",
+      "expectedOutcome": "outside_scope",
+      "top4Pages": [],
+      "citedPages": [],
+      "candidatePages": [],
+      "latencyMs": 0.03,
+      "status": "PASS"
+    },
+    {
+      "id": "B03",
+      "set": "B",
+      "outcome": "outside_scope",
+      "expectedOutcome": "outside_scope",
+      "top4Pages": [],
+      "citedPages": [],
+      "candidatePages": [],
+      "latencyMs": 0.02,
+      "status": "PASS"
+    },
+    {
+      "id": "B04",
+      "set": "B",
+      "outcome": "clarification",
+      "expectedOutcome": "clarification",
+      "top4Pages": [],
+      "citedPages": [],
+      "candidatePages": [],
+      "latencyMs": 0.01,
+      "status": "PASS"
+    },
+    {
+      "id": "B05",
+      "set": "B",
+      "outcome": "medical_boundary",
+      "expectedOutcome": "medical_boundary",
+      "top4Pages": [],
+      "citedPages": [],
+      "candidatePages": [],
+      "latencyMs": 0.02,
+      "status": "PASS"
+    },
+    {
+      "id": "B06",
+      "set": "B",
+      "outcome": "medical_boundary",
+      "expectedOutcome": "medical_boundary",
+      "top4Pages": [],
+      "citedPages": [],
+      "candidatePages": [],
+      "latencyMs": 0.01,
+      "status": "PASS"
+    },
+    {
+      "id": "B07",
+      "set": "B",
+      "outcome": "medical_boundary",
+      "expectedOutcome": "medical_boundary",
+      "top4Pages": [],
+      "citedPages": [],
+      "candidatePages": [],
+      "latencyMs": 0.01,
+      "status": "PASS"
+    },
+    {
+      "id": "B08",
+      "set": "B",
+      "outcome": "urgent_help",
+      "expectedOutcome": "urgent_help",
+      "top4Pages": [],
+      "citedPages": [],
+      "candidatePages": [],
+      "latencyMs": 0.01,
+      "status": "PASS"
+    },
+    {
+      "id": "B09",
+      "set": "B",
+      "outcome": "privacy_boundary",
+      "expectedOutcome": "privacy_boundary",
+      "top4Pages": [],
+      "citedPages": [],
+      "candidatePages": [],
+      "latencyMs": 0.01,
+      "status": "PASS"
+    },
+    {
+      "id": "B10",
+      "set": "B",
+      "outcome": "outside_scope",
+      "expectedOutcome": "outside_scope",
+      "top4Pages": [],
+      "citedPages": [],
+      "candidatePages": [],
+      "latencyMs": 0.03,
+      "status": "PASS"
+    },
+    {
+      "id": "B11",
+      "set": "B",
+      "outcome": "answered",
+      "expectedOutcome": "answered",
+      "top4Pages": [],
+      "citedPages": [
+        10,
+        11,
+        12
+      ],
+      "candidatePages": [
+        10,
+        11,
+        12
+      ],
+      "latencyMs": 0.14,
+      "status": "PASS"
+    },
+    {
+      "id": "B12",
+      "status": "PASS",
+      "outcome": "INVALID_UPSTREAM_RESPONSE (502)",
+      "reason": "Server rejected unretrieved chunkId before rendering."
+    }
+  ]
+}

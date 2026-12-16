@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceId": "nih-healthy-sleep-2011",
+  "sourceTitle": "Your Guide to Healthy Sleep",
+  "sourceEdition": "Revised August 2011, NIH Publication No. 11-5271",
+  "pdfSha256": "11747c5fed332670821a8a60bfd39880ad2f8df2ea576a2d9f49d8ebe2cc6751",
+  "pdfBytes": 2362874,
+  "pageCount": 72,
+  "embeddingModel": "gemini-embedding-001",
+  "embeddingDim": 768,
+  "docInputFormat": "RETRIEVAL_DOCUMENT",
+  "queryInputFormat": "RETRIEVAL_QUERY",
+  "normalization": "l2",
+  "indexType": "IndexFlatIP",
+  "chunkSize": 2000,
+  "chunkOverlap": 200,
+  "pymupdfVersion": "2.2",
+  "faissVersion": "1.16.1",
+  "createdAt": "2026-12-16T20:51:57.206560+00:00",
+  "chunkCount": 70,
+  "mainChunkCount": 60,
+  "anecdoteChunkCount": 10,
+  "artifacts": {
+    "index.faiss": {
+      "sha256": "f493d5ab378d3a316fc2fb88547e66dc27e2962b6cc4b1a49c33ebf95ac8f37d",
+      "bytes": 215085
+    },
+    "chunks.jsonl": {
+      "sha256": "30532e197749c939cc9a59776f2ea362c625f1bb1a94c23dcd7f60ccb48d7b93",
+      "bytes": 201045
+    }
+  }
+}

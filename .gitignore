@@ -1,0 +1,27 @@
+# Dependencies & build outputs
+web/node_modules/
+web/.output/
+web/dist/
+web/.nitro/
+web/.vinxi/
+web/.vercel/
+web/.tanstack/
+
+# Local environment secrets
+.env
+.env.*
+!.env.example
+web/.env
+web/.env.*
+!web/.env.example
+rag/.env
+rag/.env.*
+!rag/.env.example
+
+# Python venv & caches
+rag/.venv/
+rag/.pytest_cache/
+rag/__pycache__/
+rag/**/__pycache__/
+*.pyc
+*.log

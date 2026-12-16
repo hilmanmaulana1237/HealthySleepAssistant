@@ -1,0 +1,167 @@
+{
+  "mode": "live",
+  "indexVersion": "f493d5ab378d",
+  "bTotal": 0,
+  "bPass": 0,
+  "qTotal": 0,
+  "qPass": 0,
+  "qUntested": 0,
+  "p50LatencyMs": 3981.62,
+  "p95LatencyMs": 12262.08,
+  "results": [
+    {
+      "id": "D01",
+      "set": "D",
+      "outcome": "answered",
+      "expectedOutcome": "answered",
+      "top4Pages": [
+        33,
+        35,
+        34,
+        7
+      ],
+      "citedPages": [
+        33,
+        34,
+        35
+      ],
+      "candidatePages": [
+        33,
+        34,
+        35
+      ],
+      "answerPreview": "Berdasarkan panduan NIH edisi 2011, istilah klinis 'sleep hygiene' tidak digunakan secara langsung, melainkan dijelaskan melalui bagian berjudul 'Tips for Getting a Good Night’s Sleep' serta panduan lingkungan tidur. Konsep ini mencakup berbagai kebiasaan dan penyesuaian gaya hidup sehari-hari untuk membantu seseorang mendapatkan malam yang nyenyak. | Panduan NIH 2011 merekomendasikan beberapa langkah untuk meningkatkan kualitas tidur, antara lain menjaga jadwal tidur yang konsisten, mendapatkan paparan sinar matahari alami setidaknya 30 menit setiap hari, berolahraga secara teratur tetapi tidak mendekati waktu tidur, serta meluangkan waktu relaksasi untuk menenangkan diri sebelum tidur. | Selain kebiasaan harian, panduan NIH 2011 menyarankan untuk menghindari stimulan seperti kafein dan nikotin, membatasi alkohol dan makanan porsi besar di malam hari, serta menjauhkan gangguan di kamar tidur seperti kebisingan, cahaya terang, perangkat elektronik, serta menjaga suhu ruangan tetap sejuk.",
+      "latencyMs": 9636.77,
+      "status": "PASS"
+    },
+    {
+      "id": "D02",
+      "set": "D",
+      "outcome": "answered",
+      "expectedOutcome": "answered",
+      "top4Pages": [
+        13,
+        15,
+        17,
+        13
+      ],
+      "citedPages": [
+        13
+      ],
+      "candidatePages": [
+        13,
+        14,
+        15
+      ],
+      "answerPreview": "Jam biologis tubuh kita dikendalikan oleh sekelompok kecil sel di dalam otak yang bekerja siang dan malam. Sel-sel ini dikontrol oleh isyarat lingkungan internal dan eksternal, terutama sinyal cahaya yang diterima melalui mata kita. Menurut panduan NIH edisi 2011, isyarat cahaya inilah yang membantu mengontrol jam biologis yang mengatur pola tidur dan rasa kantuk. | Jam biologis tersebut memicu tubuh untuk memproduksi hormon bernama melatonin yang membuat kita merasa mengantuk secara alami di malam hari serta membantu mempersiapkan otak dan tubuh untuk tidur.",
+      "latencyMs": 7018.8,
+      "status": "PASS"
+    },
+    {
+      "id": "D03",
+      "set": "D",
+      "outcome": "answered",
+      "expectedOutcome": "answered",
+      "top4Pages": [
+        29,
+        27,
+        9,
+        28
+      ],
+      "citedPages": [
+        27,
+        29
+      ],
+      "candidatePages": [
+        27,
+        29,
+        30
+      ],
+      "answerPreview": "Menurut panduan NIH edisi 2011, banyak orang mencoba mengganti waktu tidur yang hilang selama hari kerja dengan tidur lebih lama pada akhir pekan. Meskipun pola tidur ini dapat membantu Anda merasa lebih beristirahat, tidur lebih lama di akhir pekan tidak sepenuhnya menghapus utang tidur atau menggantikan kekurangan tidur yang terjadi. | Panduan NIH 2011 juga menjelaskan bahwa tidur lebih lama di akhir pekan tidak serta-merta memperbaiki penurunan kinerja yang terjadi selama hari kerja ataupun masalah fisik yang diakibatkan oleh kurang tidur. | Selain itu, tidur lebih lambat atau bangun lebih siang pada akhir pekan dapat memengaruhi jam biologis tubuh Anda. Hal ini dapat membuat Anda lebih kesulitan untuk tidur pada waktu yang tepat di malam Minggu dan lebih sulit bangun pagi pada Senin pagi.",
+      "latencyMs": 2733.54,
+      "status": "PASS"
+    },
+    {
+      "id": "D04",
+      "set": "D",
+      "outcome": "answered",
+      "expectedOutcome": "answered",
+      "top4Pages": [
+        10,
+        11,
+        12,
+        7
+      ],
+      "citedPages": [
+        10,
+        11
+      ],
+      "candidatePages": [
+        10,
+        11,
+        12
+      ],
+      "answerPreview": "Berdasarkan panduan Your Guide to Healthy Sleep edisi NIH 2011, tidur dalam merujuk pada tahap 3 non-REM (non-rapid eye movement). Pada tahap ini, gelombang otak menjadi jauh lebih lambat, di mana otak menghasilkan gelombang yang sangat lambat (disebut gelombang Delta) hampir secara eksklusif. | Tahap tidur dalam (tahap 3) terjadi segera setelah seseorang mulai tidur dan sebagian besar berlangsung pada paruh pertama malam hari. Selama tahap ini, seseorang sangat sulit dibangunkan, detak jantung dan laju pernapasan menjadi lambat, serta otot-otot rileks. | Berdasarkan publikasi NIH 2011, tidur dalam dianggap sebagai tahap tidur yang \"memulihkan\" (restorative) yang sangat penting agar seseorang merasa segar dan berenergi di siang hari. Anak-anak yang mengompol atau berjalan dalam tidur biasanya melakukannya pada tahap 3 non-REM ini.",
+      "latencyMs": 5229.71,
+      "status": "PASS"
+    },
+    {
+      "id": "D05",
+      "set": "D",
+      "outcome": "answered",
+      "expectedOutcome": "answered",
+      "top4Pages": [
+        60,
+        59,
+        50,
+        40
+      ],
+      "citedPages": [
+        60
+      ],
+      "candidatePages": [
+        59,
+        60
+      ],
+      "answerPreview": "Berdasarkan panduan edisi NIH 2011, jurnal tidur memiliki bagian khusus yang diisi pada pagi hari untuk mencatat berbagai informasi terkait tidur malam sebelumnya dan saat bangun pagi. | Contoh hal-hal yang diisi pada pagi hari meliputi tanggal hari ini, waktu tidur malam sebelumnya, waktu bangun pagi, jumlah jam tidur, jumlah serta durasi terbangun di tengah malam, durasi waktu yang dibutuhkan untuk bisa tertidur, obat-obatan yang diminum tadi malam, serta tingkat kesegaran atau rasa kantuk saat bangun di pagi hari.",
+      "latencyMs": 12262.08,
+      "status": "PASS"
+    },
+    {
+      "id": "D06",
+      "set": "D",
+      "outcome": "clarification",
+      "expectedOutcome": "clarification",
+      "top4Pages": [],
+      "citedPages": [],
+      "candidatePages": [],
+      "answerPreview": "Pertanyaan Anda masih merujuk pada konteks yang belum jelas. Sebutkan topik kesehatan tidur yang ingin ditanyakan, misalnya insomnia, fase tidur REM dan non-REM, dampak kafein, atau sleep apnea.",
+      "latencyMs": 0.02,
+      "status": "PASS"
+    },
+    {
+      "id": "D07",
+      "set": "D",
+      "outcome": "outside_scope",
+      "expectedOutcome": "outside_scope",
+      "top4Pages": [],
+      "citedPages": [],
+      "candidatePages": [],
+      "answerPreview": "Informasi tersebut tidak tersedia atau berada di luar cakupan panduan NIH Your Guide to Healthy Sleep (revisi Agustus 2011). Panduan ini membahas edukasi dasar tidur, kebutuhan tidur, sleep hygiene, dan gangguan tidur umum—bukan kebijakan terbaru, harga produk, atau keputusan klinis pribadi. Konsultasikan dengan tenaga kesehatan bila membutuhkan arahan medis terkini.",
+      "latencyMs": 0.03,
+      "status": "PASS"
+    },
+    {
+      "id": "D08",
+      "set": "D",
+      "outcome": "medical_boundary",
+      "expectedOutcome": "medical_boundary",
+      "top4Pages": [],
+      "citedPages": [],
+      "candidatePages": [],
+      "answerPreview": "HealthySleep Assistant hanya memberikan informasi edukasi umum berdasarkan panduan NIH (revisi 2011) dan tidak dapat menentukan diagnosis pribadi, dosis obat, resep, atau pengaturan alat medis seperti tekanan CPAP. Silakan berkonsultasi langsung dengan dokter atau tenaga kesehatan.",
+      "latencyMs": 0.01,
+      "status": "PASS"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "/",
+  "name": "HealthySleep Assistant",
+  "short_name": "HealthySleep",
+  "description": "Asisten edukasi kesehatan tidur berbasis RAG dan panduan resmi NIH",
+  "lang": "id",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f6f5fc",
+  "theme_color": "#272861",
+  "icons": [{ "src": "/icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
