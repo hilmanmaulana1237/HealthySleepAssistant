@@ -83,7 +83,7 @@
 
 **Ibu Widya Puteri Aulia, S.Kom., M.T.**
 
-*Mata Kuliah Sains Data — Fakultas Sains dan Teknologi*
+[Google Scholar](https://scholar.google.com/citations?user=MZTK8IgAAAAJ&hl=id)
 
 </div>
 
